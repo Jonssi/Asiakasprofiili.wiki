@@ -1,7 +1,7 @@
 # Asiakasprofiili: Sahka
 
 
-![https://www.jamk.fi/fi/Yhteystiedot/Henkilohaku/?q=karo+saharinen](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk9VX_1Qw-SDFkgEPe4A45HMNM9xzy7Zrossu1Mmt2h7I-irVEwQ)
+![http://tinyurl.com/juy8glo](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk9VX_1Qw-SDFkgEPe4A45HMNM9xzy7Zrossu1Mmt2h7I-irVEwQ)
 
 * Karo Saharinen
 * Karo on reilu kolmekymppinen Lehtori
