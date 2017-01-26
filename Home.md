@@ -1,2 +1,2 @@
 Asiakasprofiili: Karo Saharinen
-![](https://www.getdigital.eu/web/getdigital/gfx/products/__generated__resized/1100x1100/Aufkleber_Trollface.jpg)
+![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk9VX_1Qw-SDFkgEPe4A45HMNM9xzy7Zrossu1Mmt2h7I-irVEwQ)
