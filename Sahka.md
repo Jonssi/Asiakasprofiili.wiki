@@ -12,4 +12,5 @@
 * Mahdollinen asiakas
 
 ## Laitteisto:
-*Karo käyttää työssään paljon tietokonetta ja arvostaa tietokoneen kompaktia kokoa ja pitkää akunkestoa
+* Karo käyttää työssään paljon tietokonetta ja arvostaa tietokoneen kompaktia kokoa ja pitkää akunkestoa
+* Kotonaan Karo käyttää paljon viihde-elektroniikkaa ja nauttii kehityksen aallonharjalla olevista laitteista.
